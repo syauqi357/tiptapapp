@@ -26,4 +26,4 @@
     </a>
   </div>
 <TipTap bind:content />
-<button on:click={saveArticle}>Save</button>
+<!-- <button on:click={saveArticle}>Save</button> -->
