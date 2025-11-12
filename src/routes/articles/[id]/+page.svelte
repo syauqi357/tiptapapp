@@ -43,6 +43,7 @@
 		</div>
 	{:else if article}
 		<div class="mb-6">
+      
 			<a href="/articles" class="inline-flex items-center gap-2 text-blue-600 hover:text-blue-800">
 				<!-- Back to all articles link -->
 				<span
